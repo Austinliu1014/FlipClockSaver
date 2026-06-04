@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.moved-aside
+*.xcarchive
+*.dSYM/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Signing and local release output
+*.p12
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.saver.zip
+*.app.zip
+releases/
+
+# Editors
+.vscode/
+.idea/
+*.swp

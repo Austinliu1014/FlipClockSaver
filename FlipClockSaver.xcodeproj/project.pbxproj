@@ -1,0 +1,240 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3D4C0A402E044C34004A0A10 /* FlipClockSaver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D4C0A3F2E044C34004A0A10 /* FlipClockSaver.swift */; };
+		3D4C0A432E044C5C004A0A10 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D4C0A412E044C5C004A0A10 /* Cocoa.framework */; };
+		3D4C0A442E044C5C004A0A10 /* ScreenSaver.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3D4C0A422E044C5C004A0A10 /* ScreenSaver.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		3D4C0A3B2E044BEB004A0A10 /* FlipClockSaver.saver */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlipClockSaver.saver; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D4C0A3F2E044C34004A0A10 /* FlipClockSaver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlipClockSaver.swift; sourceTree = "<group>"; };
+		3D4C0A412E044C5C004A0A10 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		3D4C0A422E044C5C004A0A10 /* ScreenSaver.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ScreenSaver.framework; path = System/Library/Frameworks/ScreenSaver.framework; sourceTree = SDKROOT; };
+		3D4C0A452E044CA8004A0A10 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D4C0A3C2E044BEB004A0A10 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D4C0A432E044C5C004A0A10 /* Cocoa.framework in Frameworks */,
+				3D4C0A442E044C5C004A0A10 /* ScreenSaver.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D4C0A312E044BEB004A0A10 = {
+			isa = PBXGroup;
+			children = (
+				3D4C0A3D2E044BEB004A0A10 /* FlipClockSaver */,
+				3D4C0A3E2E044BEB004A0A10 /* Frameworks */,
+				3D4C0A3A2E044BEB004A0A10 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3D4C0A3A2E044BEB004A0A10 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3D4C0A3B2E044BEB004A0A10 /* FlipClockSaver.saver */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3D4C0A3D2E044BEB004A0A10 /* FlipClockSaver */ = {
+			isa = PBXGroup;
+			children = (
+				3D4C0A3F2E044C34004A0A10 /* FlipClockSaver.swift */,
+				3D4C0A452E044CA8004A0A10 /* Info.plist */,
+			);
+			path = FlipClockSaver;
+			sourceTree = "<group>";
+		};
+		3D4C0A3E2E044BEB004A0A10 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3D4C0A412E044C5C004A0A10 /* Cocoa.framework */,
+				3D4C0A422E044C5C004A0A10 /* ScreenSaver.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D4C0A392E044BEB004A0A10 /* FlipClockSaver */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D4C0A4A2E044D0C004A0A10 /* Build configuration list for PBXNativeTarget "FlipClockSaver" */;
+			buildPhases = (
+				3D4C0A3C2E044BEB004A0A10 /* Frameworks */,
+				3D4C0A462E044CDD004A0A10 /* Sources */,
+				3D4C0A472E044CE5004A0A10 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlipClockSaver;
+			productName = FlipClockSaver;
+			productReference = 3D4C0A3B2E044BEB004A0A10 /* FlipClockSaver.saver */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3D4C0A322E044BEB004A0A10 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3D4C0A392E044BEB004A0A10 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 3D4C0A352E044BEB004A0A10 /* Build configuration list for PBXProject "FlipClockSaver" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3D4C0A312E044BEB004A0A10;
+			productRefGroup = 3D4C0A3A2E044BEB004A0A10 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D4C0A392E044BEB004A0A10 /* FlipClockSaver */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3D4C0A472E044CE5004A0A10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D4C0A462E044CDD004A0A10 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D4C0A402E044C34004A0A10 /* FlipClockSaver.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		3D4C0A482E044D0C004A0A10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipClockSaver/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.austinliu1014.FlipClockSaver;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = saver;
+			};
+			name = Debug;
+		};
+		3D4C0A492E044D0C004A0A10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipClockSaver/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.austinliu1014.FlipClockSaver;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				WRAPPER_EXTENSION = saver;
+			};
+			name = Release;
+		};
+		3D4C0A4B2E044D1E004A0A10 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		3D4C0A4C2E044D1E004A0A10 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D4C0A352E044BEB004A0A10 /* Build configuration list for PBXProject "FlipClockSaver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D4C0A4B2E044D1E004A0A10 /* Debug */,
+				3D4C0A4C2E044D1E004A0A10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D4C0A4A2E044D0C004A0A10 /* Build configuration list for PBXNativeTarget "FlipClockSaver" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D4C0A482E044D0C004A0A10 /* Debug */,
+				3D4C0A492E044D0C004A0A10 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3D4C0A322E044BEB004A0A10 /* Project object */;
+}

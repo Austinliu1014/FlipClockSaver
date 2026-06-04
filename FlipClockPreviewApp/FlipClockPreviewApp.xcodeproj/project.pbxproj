@@ -1,0 +1,220 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		7A11A0012E04500000110001 /* FlipClockPreviewApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A11A0022E04500000110001 /* FlipClockPreviewApp.swift */; };
+		7A11A0032E04500000110001 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7A11A0042E04500000110001 /* Cocoa.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		7A11A0022E04500000110001 /* FlipClockPreviewApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlipClockPreviewApp.swift; sourceTree = "<group>"; };
+		7A11A0042E04500000110001 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = System/Library/Frameworks/Cocoa.framework; sourceTree = SDKROOT; };
+		7A11A0052E04500000110001 /* PreviewInfo.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = PreviewInfo.plist; sourceTree = "<group>"; };
+		7A11A0062E04500000110001 /* FlipClockPreviewApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlipClockPreviewApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7A11A0072E04500000110001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A11A0032E04500000110001 /* Cocoa.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		7A11A0082E04500000110001 = {
+			isa = PBXGroup;
+			children = (
+				7A11A0092E04500000110001 /* FlipClockPreviewApp */,
+				7A11A00A2E04500000110001 /* Frameworks */,
+				7A11A00B2E04500000110001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		7A11A0092E04500000110001 /* FlipClockPreviewApp */ = {
+			isa = PBXGroup;
+			children = (
+				7A11A0022E04500000110001 /* FlipClockPreviewApp.swift */,
+				7A11A0052E04500000110001 /* PreviewInfo.plist */,
+			);
+			path = FlipClockPreviewApp;
+			sourceTree = "<group>";
+		};
+		7A11A00A2E04500000110001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7A11A0042E04500000110001 /* Cocoa.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7A11A00B2E04500000110001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7A11A0062E04500000110001 /* FlipClockPreviewApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		7A11A00C2E04500000110001 /* FlipClockPreviewApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7A11A0132E04500000110001 /* Build configuration list for PBXNativeTarget "FlipClockPreviewApp" */;
+			buildPhases = (
+				7A11A0072E04500000110001 /* Frameworks */,
+				7A11A00D2E04500000110001 /* Sources */,
+				7A11A00E2E04500000110001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FlipClockPreviewApp;
+			productName = FlipClockPreviewApp;
+			productReference = 7A11A0062E04500000110001 /* FlipClockPreviewApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		7A11A00F2E04500000110001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					7A11A00C2E04500000110001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 7A11A0102E04500000110001 /* Build configuration list for PBXProject "FlipClockPreviewApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 7A11A0082E04500000110001;
+			productRefGroup = 7A11A00B2E04500000110001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7A11A00C2E04500000110001 /* FlipClockPreviewApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7A11A00E2E04500000110001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7A11A00D2E04500000110001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A11A0012E04500000110001 /* FlipClockPreviewApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		7A11A0112E04500000110001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipClockPreviewApp/PreviewInfo.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.austinliu1014.FlipClockPreviewApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7A11A0122E04500000110001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = FlipClockPreviewApp/PreviewInfo.plist;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.austinliu1014.FlipClockPreviewApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		7A11A0142E04500000110001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7A11A0152E04500000110001 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7A11A0102E04500000110001 /* Build configuration list for PBXProject "FlipClockPreviewApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A11A0142E04500000110001 /* Debug */,
+				7A11A0152E04500000110001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7A11A0132E04500000110001 /* Build configuration list for PBXNativeTarget "FlipClockPreviewApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7A11A0112E04500000110001 /* Debug */,
+				7A11A0122E04500000110001 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 7A11A00F2E04500000110001 /* Project object */;
+}
